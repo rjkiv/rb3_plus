@@ -15,6 +15,7 @@
 | Fix You | Coldplay | G: E Standard <br> B: E Standard | G: Eb Standard <br> B: same as in-game |
 | The Scientist | Coldplay | G: E Standard<br>B: E Standard | G: F Standard (E Standard, capo on 1st Fret)<br> B: same as in-game |
 | Viva La Vida | Coldplay | G: E Standard<br>B: E Standard | G: F Standard (E Standard, capo on 1st fret)<br> B: Eb Standard |
+| Cold | Crossfade | G: Drop D<br>B: E Standard | G: same as in-game<br> B: B Standard |
 | Child in Time | Deep Purple | G: E Standard<br>B: E Standard | same as in-game |
 | Dance, Dance | Fall Out Boy | G: E Standard<br>B: E Standard | same as in-game |
 | Landslide | Fleetwood Mac | G: E Standard | G: G Standard (E Standard, capo on 3rd fret) |
