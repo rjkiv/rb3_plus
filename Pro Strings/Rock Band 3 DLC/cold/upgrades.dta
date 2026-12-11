@@ -1,0 +1,12 @@
+(cold
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/cold_plus.mid")
+   (song_id 1010599)
+   (rank
+      (real_guitar 300)
+      (real_bass 175)
+   )
+   (real_guitar_tuning (-2 0 0 0 0 0)) ;
+   (real_bass_tuning (0 0 0 0)) ;
+   ;(rb3_plus_author CatWithAMustache)
+   )
