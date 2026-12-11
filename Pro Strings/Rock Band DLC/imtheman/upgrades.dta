@@ -1,0 +1,11 @@
+(imtheman
+   (upgrade_version 1)
+   (midi_file "songs_upgrades/imtheman_plus.mid")
+   (song_id 1006175)
+   (rank
+      (real_guitar 180)
+	  (real_bass 0)
+   )
+   (real_guitar_tuning (0 0 0 0 0 0))
+   ;(rb3_plus_author NPR1209)
+)
