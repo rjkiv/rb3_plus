@@ -28,6 +28,10 @@
             'vocals'
             (8 9)
          )
+         (
+            'keys'
+            (10 11)
+         )
       )
    )
    (
@@ -68,6 +72,8 @@
    ('guitar' 240)
    ('bass' 245)
    ('vocals' 240)
+   ('keys' 398)
+   ('real_keys' 398)
    ('band' 365)
 )
 ('genre' 'rock')
@@ -76,5 +82,8 @@
 ('song_location' 2)
    (downloaded TRUE)
    (exported TRUE)
+(version 30)
+(vocal_tonic_note 4)
+(song_tonality 0)
+(keys_author "Linos Melendi, SonicSBL")
 )
-
