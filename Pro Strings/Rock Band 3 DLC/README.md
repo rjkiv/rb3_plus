@@ -22,7 +22,7 @@
 | I Can't Go For That (No Can Do) | Hall & Oates | G: E Standard<br>B: E Standard | same as in-game |
 | Alone | Heart | G: E Standard<br>B: E Standard | G: same as in-game<br> B: Db Standard |
 | Oh My Love | John Lennon | G: E Standard<br>B: E Standard | same as in-game |
-| Freak on a Leash | KoRn | G: ADGCFA<br>B: E Standard | G: ADGCFA<br>B: A Standard |
+| Freak on a Leash | KoRn | G: A D G C F A<br>B: E Standard | G: A D G C F A<br>B: A Standard |
 | Re-Arranged | Limp Bizkit | G: E Standard<br>B: E Standard | G: C# Standard<br>B: C# Standard |
 | Breaking the Habit | Linkin Park | G: E Standard<br>B: Drop D | same as in-game |
 | Burn It Down | Linkin Park | G: E Standard<br>B: Drop D | same as in-game |
