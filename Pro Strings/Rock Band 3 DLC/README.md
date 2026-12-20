@@ -27,6 +27,7 @@
 | Burn It Down | Linkin Park | G: E Standard<br>B: Drop D | same as in-game |
 | Numb | Linkin Park | G: Drop D<br>B: Drop D | G: Eb Drop Db<br>B: Eb Drop Db |
 | Shadow of the Day | Linkin Park | G: E Standard<br>B: E Standard | same as in-game |
+| Hard Rock Hallelujah | Lordi | G: E Standard<br>B: E Standard | G: D Standard<br>B: D Standard |
 | Sanctified | Nine Inch Nails | G: E Standard<br>B: E Standard | same as in-game |
 | Terrible Lie | Nine Inch Nails | G: E Standard<br>B: E Standard | same as in-game |
 | Rape Me | Nirvana | G: E Standard <br> B: E Standard | G: Eb Standard <br> B: Eb Standard |
