@@ -10,6 +10,7 @@
 | 21st Century (Digital Boy) | Bad Religion | G: E Standard<br>B: E Standard | same as in-game |
 | Mony Mony | Billy Idol | G: E Standard<br>B: E Standard | same as in-game |
 | What a Horrible Night to Have a Curse | The Black Dahlia Murder | G: E Standard<br>B: E Standard | G: C Standard<br>B: C Standard |
+| Adam's Song | Blink-182 | G: E Standard<br>B: E Standard | G: D Standard<br> B: same as in-game  |
 | What's My Age Again? | Blink-182 | G: E Standard<br>B: E Standard | same as in-game |
 | The Diary of Jane | Breaking Benjamin | G: Drop D<br>B: Drop D | G: C Drop Bb<br>B: C Drop Bb |
 | Waking the Demon | Bullet for my Valentine | G: Drop D<br>B: Drop D | G: D Drop C<br>B: D Drop C |
